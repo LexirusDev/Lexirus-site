@@ -1,0 +1,263 @@
+Build 45 grammar supplements (2026-09-30)
+OpenRussian frozen noun, verb and adjective CSV cells are reused with attribution:
+https://en.openrussian.org/about
+License: CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Snapshot and row hashes are recorded in each morphology_supplements.evidence_json.
+Russian Wiktionary contributors, срезаться revision 12442187 (first homograph,
+perfective examination sense); literal paradigm cells, translated labels:
+https://ru.wiktionary.org/w/index.php?title=срезаться&oldid=12442187
+https://ru.wiktionary.org/wiki/Викисловарь:Авторские_права
+Derived grammar supplement data is offered under CC BY-SA 4.0. Original BKRS
+source records and user-owned data are unchanged.
+
+LEXIRUS Third-Party Notices
+
+Build 62 numeric count-noun instrumental variants
+Russian Wiktionary pinned revisions:
+двойка: https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B2%D0%BE%D0%B9%D0%BA%D0%B0&oldid=13367466
+тройка: https://ru.wiktionary.org/w/index.php?title=%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0&oldid=12378120
+пятёрка: https://ru.wiktionary.org/w/index.php?title=%D0%BF%D1%8F%D1%82%D1%91%D1%80%D0%BA%D0%B0&oldid=13801020
+семёрка: https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%B5%D0%BC%D1%91%D1%80%D0%BA%D0%B0&oldid=12415681
+Reviewed 48 literal source cells; added only three missing instrumental singular alternatives.
+
+Build 61 сотня instrumental singular alternate review
+Russian Wiktionary, pinned revision 12483141:
+https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%BE%D1%82%D0%BD%D1%8F&oldid=12483141
+Reviewed only the existing noun сотня #26139; added source-listed со́тнею beside со́тней.
+
+Build 60 снимок gender and genitive example review
+Russian Wiktionary, pinned revision 10832332:
+https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA&oldid=10832332
+Gramota independently confirms masculine gender. Reviewed only снимок #25840 and the grammatical genitive-singular examples for снимка #25839.
+
+Build 59 тысяча II instrumental variant review
+Russian Wiktionary, pinned revision 14253366:
+https://ru.wiktionary.org/w/index.php?title=%D1%82%D1%8B%D1%81%D1%8F%D1%87%D0%B0&oldid=14253366
+Reviewed only the noun-II instrumental singular variants and kept numeral I as a separate identity.
+
+Build 58 sto and СТО identity review
+Russian Wiktionary, pinned source pages and exact revisions:
+сто (revision 14249711): https://ru.wiktionary.org/w/index.php?title=%D1%81%D1%82%D0%BE&oldid=14249711
+СТО (revision 8612774): https://ru.wiktionary.org/w/index.php?title=%D0%A1%D0%A2%D0%9E&oldid=8612774
+
+Build 57 numeric-noun gender review
+Russian Wiktionary, pinned source pages and exact revisions:
+десятка (revision 13507683): https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%BA%D0%B0&oldid=13507683
+десяток (revision 14355272): https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%BE%D0%BA&oldid=14355272
+
+Build 56 numeral and quantifier review
+Russian Wiktionary, frozen source pages and exact revisions:
+два (revision 14127324): https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B2%D0%B0&oldid=14127324
+двое (revision 13950818): https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B2%D0%BE%D0%B5&oldid=13950818
+десятый (revision 13295537): https://ru.wiktionary.org/w/index.php?title=%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D1%8B%D0%B9&oldid=13295537
+мало (revision 14096906): https://ru.wiktionary.org/w/index.php?title=%D0%BC%D0%B0%D0%BB%D0%BE&oldid=14096906
+миллиард (revision 14363219): https://ru.wiktionary.org/w/index.php?title=%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D1%80%D0%B4&oldid=14363219
+миллиардный (revision 12443685): https://ru.wiktionary.org/w/index.php?title=%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D1%80%D0%B4%D0%BD%D1%8B%D0%B9&oldid=12443685
+миллион (revision 14377315): https://ru.wiktionary.org/w/index.php?title=%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD&oldid=14377315
+много (revision 13955691): https://ru.wiktionary.org/w/index.php?title=%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE&oldid=13955691
+немало (revision 11986513): https://ru.wiktionary.org/w/index.php?title=%D0%BD%D0%B5%D0%BC%D0%B0%D0%BB%D0%BE&oldid=11986513
+немного (revision 13955708): https://ru.wiktionary.org/w/index.php?title=%D0%BD%D0%B5%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE&oldid=13955708
+несколько (revision 14155457): https://ru.wiktionary.org/w/index.php?title=%D0%BD%D0%B5%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE&oldid=14155457
+один (revision 14160733): https://ru.wiktionary.org/w/index.php?title=%D0%BE%D0%B4%D0%B8%D0%BD&oldid=14160733
+первый (revision 14240496): https://ru.wiktionary.org/w/index.php?title=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B9&oldid=14240496
+полтора (revision 13979901): https://ru.wiktionary.org/w/index.php?title=%D0%BF%D0%BE%D0%BB%D1%82%D0%BE%D1%80%D0%B0&oldid=13979901
+пятый (revision 12376879): https://ru.wiktionary.org/w/index.php?title=%D0%BF%D1%8F%D1%82%D1%8B%D0%B9&oldid=12376879
+семеро (revision 13999632): https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%B5%D0%BC%D0%B5%D1%80%D0%BE&oldid=13999632
+сколько (revision 14142886): https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE&oldid=14142886
+сорок (revision 13026570): https://ru.wiktionary.org/w/index.php?title=%D1%81%D0%BE%D1%80%D0%BE%D0%BA&oldid=13026570
+столько (revision 9637798): https://ru.wiktionary.org/w/index.php?title=%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE&oldid=9637798
+третий (revision 14166363): https://ru.wiktionary.org/w/index.php?title=%D1%82%D1%80%D0%B5%D1%82%D0%B8%D0%B9&oldid=14166363
+три (revision 14252701): https://ru.wiktionary.org/w/index.php?title=%D1%82%D1%80%D0%B8&oldid=14252701
+тысяча (revision 14253366): https://ru.wiktionary.org/w/index.php?title=%D1%82%D1%8B%D1%81%D1%8F%D1%87%D0%B0&oldid=14253366
+четвёртый (revision 14054877): https://ru.wiktionary.org/w/index.php?title=%D1%87%D0%B5%D1%82%D0%B2%D1%91%D1%80%D1%82%D1%8B%D0%B9&oldid=14054877
+шестеро (revision 9987392): https://ru.wiktionary.org/w/index.php?title=%D1%88%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE&oldid=9987392
+Д. В. Сичинава, «Числительные», 2018; Institute of the Russian Language, RAS. Classification and limited inflection evidence for quantitative-pronominal words.
+https://ruslang.ru/doc/sitchinava/Sitchinava-2018-num_KG.pdf
+
+Build 55 numeral review
+Russian Wiktionary, оба, revision 13956032; literal standard paradigm and the source-marked colloquial feminine variant.
+https://ru.wiktionary.org/w/index.php?title=%D0%BE%D0%B1%D0%B0&oldid=13956032
+Д. В. Сичинава, «Числительные», 2018, printed p. 237; source URL and evidence hash are recorded in BuildArtifacts/build55.
+https://ruslang.ru/doc/sitchinava/Sitchinava-2018-num_KG.pdf
+
+Build 42 reviewed dictionary and display-stress revisions (2026-09-14)
+
+Build 43 resource rebuild (2026-09-15) preserves Build 42 dictionary rows,
+stable identities, BKRS record IDs, stable_key values and raw DSL. The search
+index and dictionary content-revision metadata were rebuilt from the immutable
+Build 42 resources; no morphology was synthesized without source evidence.
+Gramota.ru entries used to verify нейро́нный, умозри́тельный, каллигра́фия,
+взя́ться and ро́спись, including applicable forms and contextual spelling:
+https://gramota.ru/meta/neyronnyy
+https://gramota.ru/meta/umozritelnyy
+https://gramota.ru/meta/kalligrafiya
+https://gramota.ru/meta/vzyatsya
+https://gramota.ru/meta/rospis
+https://gramota.ru/biblioteka/spravochniki/slovar-trudnostey/podpis-rospis-i-viza
+The raw BKRS DSL is preserved. Product display revisions are recorded in the
+Build 42 definition_stress_revisions audit and are limited to exact existing
+word-form evidence; unresolved ambiguity remains in the review queue.
+
+Build 41 reviewed dictionary additions (2026-09-14)
+Russian Wiktionary contributors: оцифровывать, revision 12119389.
+https://ru.wiktionary.org/w/index.php?title=оцифровывать&oldid=12119389
+Morphological facts and short example phrases were checked against this page;
+the displayed examples use the imperfective infinitive. Wiktionary page text
+is available under CC BY-SA; attribution and license information:
+https://ru.wiktionary.org/wiki/Викисловарь:Авторские_права
+https://creativecommons.org/licenses/by-sa/4.0/
+Build 41 factual reviews also used the National Bank of Ukraine, Central Bank
+of Azerbaijan, Banco Central do Brasil, German Bundestag, UK Met Office,
+Gramota.ru, encyclopedia entries and the preserved BKRS export.
+Per-entry source URLs, before/after text and stable IDs are recorded in
+Tools/build41_reviewed.json and the generated review-changes.json.
+Original BKRS record IDs, stable keys and raw DSL remain unchanged.
+
+SwiftyOpenCC (v2.0.0-beta, revision 1d8105a0f7199c90af722bff62728050c858e777)
+Copyright (c) 2017 DengXiang
+https://github.com/ddddxxx/SwiftyOpenCC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+OpenCC (vendored by SwiftyOpenCC, version 1.1.x)
+Copyright 2010-2026 Carbo Kuo and contributors
+Licensed under the Apache License, Version 2.0.
+The complete license text is bundled with LEXIRUS as
+OpenCC-Apache-2.0-LICENSE.txt and is also available at
+https://www.apache.org/licenses/LICENSE-2.0 .
+
+SQLite / FTS5 and Apple system frameworks are supplied by the operating
+system; they are not vendored by this project.
+
+Build 63 двойка animacy and accusative plural review
+The official Zaliznyak sixth-edition online dictionary entry and its grammatical symbol key were consulted for the animacy and plural accusative rule:
+https://gramdict.ru/search/двойка
+https://gramdict.ru/declension/symbols
+A conflicting Russian Wiktionary revision 13367466 was retained in the review evidence:
+https://ru.wiktionary.org/w/index.php?title=двойка&oldid=13367466
+Corrected only the plural accusative of existing identity #13186; preserved its genitive plural and identity.
+
+Build 64 APEC full-name stress review
+Stress marks for the exact reverse-translation name were checked against the Great Russian Encyclopedia, vol. 1 (Moscow, 2005), article by N. P. Maletin, and the frozen OpenRussian adjective data; data attribution and CC BY-SA 4.0 terms are available at https://en.openrussian.org/dictionary-data.
+Source entry: https://old.bigenc.ru/political_science/text/1803596
+Only the identity-bound Russian display string was changed; the unmarked abbreviation АТЭС was retained.
+
+Build 65 BKRS headword stress display review
+The display form чита́ть for one existing BKRS headword was checked against Грамота.ру's Большой толковый словарь русского языка and the frozen OpenRussian verb table. OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+Gramota dictionary result: https://gramota.ru/poisk?mode=all&query=%D0%A7%D0%B8%D1%82%D0%B0%D1%82%D1%8C
+Only an additive display override was added; source record and stable identity remain unchanged.
+
+Build 66 BKRS headword stress review
+The display form каллигра́фия for one existing BKRS headword was checked against Грамота.ру's Русское словесное ударение and the frozen OpenRussian noun table. OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+Gramota dictionary search: https://gramota.ru/poisk?mode=slovari&query=%D0%BA%D0%B0%D0%BB%D0%BB%D0%B8%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F
+Only an additive display override was added; source record and stable identity remain unchanged.
+
+Build 67 BKRS reverse-record body stress review
+The two display forms гну́сный and гну́сная in one existing reverse-record body were checked against Грамота.ру and OpenRussian's frozen adjective table and live declension page. OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+Gramota dictionary search: https://gramota.ru/poisk?mode=all&query=%D0%B3%D0%BD%D1%83%D1%81%D0%BD%D1%8B%D0%B9
+Only a dictionary-side display review was added; source record and stable identity remain unchanged.
+
+Build 68 BKRS example body stress review
+The forms пересыла́ть and приве́т in one existing BKRS example body were checked against Грамота.ру and OpenRussian sources, including frozen OpenRussian verb and noun tables. OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+Gramota: https://gramota.ru/poisk?dicts%5B0%5D=49&mode=slovari&query=%D0%BF%D0%B5%D1%80%D0%B5%D1%81%D1%8B%D0%BB%D0%B0%D1%82%D1%8C&simple=0
+Only a dictionary-side display review was added; the source record and stable identity remain unchanged.
+
+Build 69 BKRS headword stress and capitalization review
+The display form Кра́йний Се́вер for one existing BKRS headword was checked against the official Gramota Russian Orthographic Dictionary and frozen OpenRussian adjective and noun tables. OpenRussian data attribution and CC BY-SA 4.0 terms: https://gramota.ru/poisk?mode=slovari&query=%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%2A
+OpenRussian data: https://en.openrussian.org/dictionary-data
+Only a dictionary-side display review was added; the source record and stable identity remain unchanged.
+
+Build 70 BKRS example body stress review
+The eight stressed forms in one existing BKRS example body were checked against Gramota.ру dictionary entries and frozen OpenRussian inflected-form tables. OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+Gramota.ру: https://gramota.ru/poisk?mode=all&query=%D0%B2%D0%B0%D1%88, https://gramota.ru/meta/zdorove, https://gramota.ru/meta/supruga, https://gramota.ru/meta/peredat, https://gramota.ru/meta/privet, https://gramota.ru/poisk?mode=slovari&query=%D0%BC%D0%B5%D0%BD%D1%8F, https://gramota.ru/poisk?mode=slovari&query=%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%D1%81%D1%8F
+Only a dictionary-side display review was added; source text and stable identity remain unchanged.
+
+Build 71 NATO abbreviation stress review
+The saved-history abbreviation НАТО is displayed as НА́ТО based on the Dictionary of Difficulties and Big Explanatory Dictionary entries on Gramota.ru, corroborated by a frozen OpenRussian literal stress form. Only its display stress changed.
+Gramota.ru: https://gramota.ru/poisk?mode=slovari&query=%D0%9D%D0%90%D0%A2%D0%9E
+OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+
+Build 72 ООО abbreviation stress review
+The saved-history abbreviation ООО is displayed as ООО́ based on the Russian Orthographic Dictionary result on Gramota.ru, corroborated by a frozen OpenRussian literal stress form. Only its display stress changed.
+Gramota.ru: https://gramota.ru/poisk?mode=all&query=%D0%9E%D0%9E%D0%9E&simple=0
+OpenRussian data attribution and CC BY-SA 4.0 terms: https://en.openrussian.org/dictionary-data
+
+Build 73 МГУ abbreviation stress review
+МГУ́ is an explicitly inferred display accent: Gramota identifies the abbreviation's letter-name reading [эм-гэ-у] and gives a general rule that stress usually falls on the final syllable. No direct dictionary headword attestation for МГУ́ was located.
+https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-upotreblyat-abbreviatury
+https://gramota.ru/biblioteka/spravochniki/pravila-russkoy-orfografii-i-punktuatsii/abbreviatury-i-proizvodnye-ot-nikh-slova
+https://gramota.ru/poisk?mode=spravka&query=%D0%B0%D0%B1%D0%B1%D1%80%D0%B5%D0%B2%D0%B5%D0%B0%D1%82%D1%83%D1%80%D0%B0
+
+Build 74 МЦД abbreviation stress review
+The spelling МЦД́ is a source-supported inference from a directly recorded phonetic transcription [ɛm t͡sɛ ˈdɛ] (эм-цэ-дэ́), the official expansion Московские центральные диаметры, and Gramota's general stress rule for initial abbreviations. No normative dictionary headword МЦД́ was located.
+https://transport.mos.ru/mcd/about
+https://gramota.ru/biblioteka/spravochniki/pismovnik/kak-pravilno-sokrashchat-slova
+https://en.wiktionary.org/wiki/%D0%9C%D0%A6%D0%94
+Wiktionary contributors, МЦД, revision 85350261, CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Build 75 бизнес-процесс stress review
+The displayed form би́знес-проце́сс is directly attested as БИ́ЗНЕС-ПРОЦЕ́СС in Gramota's Современный словарь иностранных слов. The frozen OpenRussian data row for бизнес independently records би'знес; that component acute is propagated across the 12 displayed case forms while preserving their endings.
+https://gramota.ru/storage/public/normdicts/slovar_inostr_slov.pdf
+https://en.openrussian.org/dictionary-data
+OpenRussian data attribution and CC BY-SA 4.0 terms apply.
+
+Build 79 source-reviewed Russian stress batch
+The curated dictionary display now incorporates exact-source headword corrections and a consolidated review of displayed inflections. Each reviewed cell records its evidence type in curated_display_stress_reviews_v79; full source URLs and captured wording are retained with the review. This batch changes no raw BKRS data. OpenRussian component crosswalk evidence remains covered by the existing attribution and CC BY-SA 4.0 notice: https://en.openrussian.org/dictionary-data
+Official sources include Грамота.ру normative dictionaries and the Russian Academy's Орфографическое комментирование русского словаря (https://oross.ruslang.ru/).
+
+Build 80 source-reviewed pol-compound secondary stress
+Five curated stress displays were reviewed with captured official Gramota sources. The per-cell direct/rule-inference distinction is stored in curated_display_stress_reviews_v80. No BKRS source record or raw corpus content was changed.
+
+Build 81 source-reviewed абитуриентка morphology
+The existing BKRS Russian-headword identity is supplemented with a source-reviewed feminine noun paradigm from OpenRussian, independently checked against a frozen Russian Wiktionary revision and Gramota stress/ending evidence. The exact source snapshots and per-cell table are recorded in morphology_source_reviews_v81.
+
+Build 85 source-bound abbreviation morphology review
+Reviewed only source-attested declension facts and forms for МИД, ЗАГС, and БАМ. МИД preserves the formal/colloquial register distinction; ЗАГС uses Gramota's full table; БАМ includes only directly attested case forms. No inferred paradigm was added.
+Sources: https://gramota.ru/meta/zags ; https://gramota.ru/poisk?mode=slovari&query=%D0%9C%D0%98%D0%94 ; https://gramota.ru/poisk?dicts%5B0%5D=42&mode=slovari&query=%D0%B1%D0%B0%D0%BC&simple=0 ; https://gramota.ru/poisk?mode=spravka&page=2&query=%D0%B1%D0%B0%D1%82%D1%83%D0%BC%D0%B5 ; https://mintrans.gov.ru/press-center/news/11209
+
+Build 86 source-bound identity, morphology, and stress review
+Separated the lowercase common noun а́с from uppercase abbreviation АС, retaining the abbreviation identity. Added only the twelve forms printed in the cited Gramota entry; abbreviation stress and declension remain pending. Added source-attested headword stress to АО and АЭС without changing their identities or forms.
+Sources: https://gramota.ru/meta/as ; https://gramota.ru/poisk?mode=all&query=%D0%90%D0%9E ; https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D1%8D%D1%81&simple=0 ; https://moot.arbitration.ru/upload/medialibrary/2bd/f8ymj9804n5jk1jd0qy9h5gj5kluhi0n/Isk_Komanda_63_MGU.pdf
+
+Build 87 source-bound abbreviation morphology review
+Recorded source-backed gender and non-declension for АТС, АТЭС, and ВИЧ; preserved the dictionary disagreement on БРИКС gender while confirming non-declension. Added no forms or headword stress.
+Sources: https://gramota.ru/storage/public/normdicts/orfograficheskij_slovar.pdf ; https://gramota.ru/poisk?mode=slovari&query=%D0%B0%D1%82%D1%8D%D1%81&simple=0 ; https://gramota.ru/poisk?mode=all&query=%D0%B0%D1%82%D1%8D%D1%81&simple=0 ; https://gramota.ru/poisk?mode=all&query=%D0%91%D0%A0%D0%98%D0%9A%D0%A1&simple=0
+
+Build 88 source-bound abbreviation morphology review
+Recorded sourced gender and non-declension for АСУ, АЦП, БД, and БТИ. Added no forms or headword stress.
+Sources: https://gramota.ru/poisk?mode=all&query=%D0%90%D0%A1%D0%A3&simple=0 ; https://orfo.ruslang.ru/search/word?page=3&query=%D1%81%D0%BE%D0%BA%D1%80.&text_check=2&title_check=1&yo=0 ; https://orfo.ruslang.ru/search/word?page=2&query=%D1%81%D0%BE%D0%BA%D1%80.&text_check=2&title_check=1&yo=0
+
+Build 89 source-bound abbreviation morphology review
+Recorded source-attested gender and indeclinability for ВМФ, ВНП, and ГИБДД. No forms, headword stress, definitions, or examples changed.
+Sources: https://gramota.ru/poisk?mode=all&query=%D0%92%D0%9C%D0%A4 ; https://gramota.ru/storage/public/normdicts/orfograficheskij_slovar.pdf ; https://gramota.ru/poisk?mode=all&query=%D0%93%D0%98%D0%91%D0%94%D0%94
+
+Bulk BKRS software-generated morphology supplement
+The static Russian morphology resource uses pymorphy3 2.0.6 and the
+pymorphy3-dicts-ru 2.4.417150.4580142 dictionary. Dictionary and paradigm data
+are derived from OpenCorpora (dictionary revision 417150; corpus revision
+4580142), attributed to OpenCorpora and licensed CC BY-SA 3.0:
+https://opencorpora.org/ ; https://creativecommons.org/licenses/by-sa/3.0/.
+The generated subset consists of selected basic paradigms; displayed stress
+has not been verified. The OpenCorpora-derived data remains under CC BY-SA 3.0.
+
+pymorphy3 software is Copyright (c) 2022 and licensed under the MIT License:
+https://github.com/no-plagiarism/pymorphy3/blob/master/LICENSE.txt
+The pymorphy3-dicts-ru package identifies its code as MIT-licensed and its
+dictionary data as Creative Commons Attribution-Share Alike:
+https://pypi.org/project/pymorphy3-dicts-ru/2.4.417150.4580142/

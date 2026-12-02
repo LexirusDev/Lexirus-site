@@ -1,0 +1,19 @@
+动词词形补充资料（2026-11-11）
+
+OpenCorpora
+资料经 pymorphy3 2.0.6 与 pymorphy3-dicts-ru 2.4.417150.4580142 取得。
+词形资料沿用 CC BY-SA 3.0，软件采用 MIT 许可证。
+https://opencorpora.org/
+https://github.com/no-plagiarism/pymorphy3
+https://github.com/pymorphy2/pymorphy2-dicts
+https://creativecommons.org/licenses/by-sa/3.0/
+
+俄语维基词典与英语维基词典
+署名为两站贡献者。维基词典资料沿用 CC BY-SA 4.0。
+https://ru.wiktionary.org/
+https://en.wiktionary.org/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Lexirus 将部分词形表转换为中文语法标签，沿用来源重音与已收录的变体。
+形动词变格参考 OpenCorpora。部分变格使用该词形的词干和规则形容词词尾补全。
+第三方许可证及通知见 THIRD_PARTY_NOTICES.txt。
